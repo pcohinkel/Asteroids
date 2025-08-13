@@ -20,6 +20,7 @@ def main():
         player.draw(screen)
         pygame.display.flip()
         dt = timer.tick(60.0) / 1000.0
+        player.update(dt)
 
 
     print("Starting Asteroids!")
